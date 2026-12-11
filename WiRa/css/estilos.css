@@ -1,0 +1,188 @@
+@font-face {
+  font-family: Poppins;
+  src: url("../fonts/Poppins-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Nunito;
+  src: url("../fonts/Nunito-Regular.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: Nunito;
+  src: url("../fonts/Nunito-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --ciruela: #321633;
+  --purpura: #51386c;
+  --oro: #f5c443;
+  --marfil: #f8f3ee;
+  --lavanda: #eee6ef;
+  --muted: #604c63;
+  --max-width: 69rem;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--marfil);
+  color: var(--ciruela);
+  font: 1rem/1.58 Nunito, sans-serif;
+}
+img { display: block; max-width: 100%; }
+figure, h1, h2, h3, p { margin: 0; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+section[id] { scroll-margin-top: 1rem; }
+.header-inner, .hero-inner, .section, .footer-inner {
+  width: min(calc(100% - 2.5rem), var(--max-width));
+  margin-inline: auto;
+}
+.header-inner, .footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.header-inner { min-height: 4.65rem; }
+.brand { flex: 0 0 auto; }
+.brand img { width: 4.1rem; height: 3.65rem; object-fit: contain; mix-blend-mode: multiply; }
+nav { display: flex; gap: clamp(.75rem, 4vw, 2rem); }
+nav a, .footer a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  font-size: .92rem;
+  font-weight: 700;
+  text-underline-offset: .25em;
+}
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.hero { background: var(--ciruela); color: var(--marfil); }
+.hero-inner { padding-block: 2.1rem 1.35rem; }
+.eyebrow {
+  margin-bottom: .63rem;
+  color: var(--purpura);
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+.hero .eyebrow { color: var(--oro); }
+h1, h2, h3 { font-family: Poppins, sans-serif; line-height: 1.08; }
+h1 { font-size: clamp(2.7rem, 13vw, 6rem); letter-spacing: -.065em; }
+h2 { font-size: clamp(1.8rem, 7vw, 3.35rem); letter-spacing: -.052em; }
+h3 { font-size: 1.04rem; }
+.hero-description { max-width: 28rem; margin-top: .93rem; color: #f5e6ee; }
+.button {
+  display: inline-flex;
+  min-height: 3.125rem;
+  margin-top: 1.3rem;
+  align-items: center;
+  justify-content: center;
+  padding: .65rem 1.15rem;
+  border-radius: .27rem;
+  background: var(--oro);
+  color: var(--ciruela);
+  font-weight: 700;
+  text-decoration: none;
+}
+.button:hover { background: #ffd873; }
+.button:focus-visible { outline-color: var(--oro); }
+.hero-figure { margin-top: 1.6rem; }
+.hero-figure img {
+  width: 100%;
+  height: clamp(15.75rem, 66vw, 23rem);
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 42% 42% .25rem .25rem / 45% 45% .25rem .25rem;
+}
+figcaption { margin-top: .5rem; font-size: .8125rem; }
+.hero figcaption { color: #ead7ea; }
+.section { padding-block: clamp(2.5rem, 7vw, 5rem); }
+.section-heading { margin-bottom: 1.35rem; }
+.steps { list-style: none; display: grid; padding: 0; margin: 0; }
+.steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: .9rem;
+  padding-block: 1rem;
+  border-top: 1px solid #c3b1c4;
+}
+.steps li:last-child { border-bottom: 1px solid #c3b1c4; }
+.step-number {
+  display: grid;
+  flex: 0 0 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--oro);
+  font-weight: 700;
+}
+.steps h3 { margin: .16rem 0 .33rem; }
+.proof-note {
+  max-width: 52rem;
+  margin-top: 1.1rem;
+  padding: .75rem .95rem;
+  border-left: 3px solid var(--purpura);
+  background: var(--lavanda);
+  color: var(--muted);
+  font-size: .9rem;
+}
+.story { background: var(--lavanda); }
+.story-inner { display: grid; gap: 1.6rem; }
+.story-inner p:not(.eyebrow) { max-width: 33rem; margin-top: 1rem; }
+.story-figure img {
+  width: 100%;
+  height: clamp(17rem, 68vw, 30rem);
+  object-fit: cover;
+  object-position: 50% 42%;
+  border-radius: .25rem;
+}
+.story-figure figcaption { color: var(--muted); }
+.storage-card {
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  border: 1px solid #bdacbf;
+  border-left: .4rem solid var(--oro);
+}
+.storage-card p:last-child { max-width: 36rem; margin-top: .8rem; }
+.footer { background: var(--ciruela); color: var(--marfil); }
+.footer-inner { padding-block: .8rem; flex-wrap: wrap; }
+.footer p { font-size: .875rem; }
+
+@media (min-width: 48rem) {
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 3rem;
+    padding-block: 3.3rem 2.75rem;
+  }
+  .hero-figure { margin: 0; }
+  .hero-figure img { height: clamp(24rem, 38vw, 33rem); }
+  .steps { grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .steps li, .steps li:last-child { border-bottom: 1px solid #c3b1c4; }
+  .story-inner { grid-template-columns: 1fr .85fr; align-items: center; gap: 4rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+.botany, .about-intro, .gallery { display:grid; gap:1.4rem; }
+.botany figure img, .gallery img { width:100%; border-radius:.3rem; }
+.botany p:not(.eyebrow), .about-intro p { margin-top:1rem; max-width:38rem; }
+.botany figcaption, .gallery figcaption { color:var(--muted); line-height:1.5; }
+.about { background:#f0e6da; border-block:1px solid #dfcfc3; }
+.mark-panel { display:grid; place-items:center; background:var(--marfil); border:1px solid #d7c9ce; border-radius:5rem 5rem .25rem .25rem; padding:1.7rem; }
+.mark-panel img { width:10rem; mix-blend-mode:multiply; }
+.gallery-heading { margin:2.6rem 0 1.15rem; font-size:1.32rem; line-height:1.25; }
+.gallery img { aspect-ratio:1.65; object-fit:contain; background:#ecd4c5; }
+.gallery figure { margin-bottom:.5rem; }
+@media(min-width:48rem) {
+ .botany,.about-intro { grid-template-columns:.8fr 1fr; align-items:center; gap:3rem; }
+ .gallery { grid-template-columns:1fr 1fr; }
+}
+@media(max-width:23rem) { .header-inner { width:calc(100% - 1.2rem); gap:.3rem; } nav { gap:.65rem; } nav a { font-size:.84rem; } }
